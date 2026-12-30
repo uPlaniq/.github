@@ -2,17 +2,17 @@
 
 <img src="logo.png" alt="Finvora" width="120" />
 
-# Finvora
+# uPlaniq
 
 **Tu mundo financiero completo. Una sola plataforma.**
 
 Cuentas, presupuestos, patrimonio e inversión en un único panel privado.
 
-[Web](https://finvora.pabloglezs.es) · [Contacto](mailto:finvora.platform@gmail.com)
+[Web](https://uplaniq.com) · [Contacto](mailto:info@uplaniq.com)
 
 </div>
 
-## Qué es Finvora
+## Qué es uPlaniq
 
 Un gestor patrimonial privado para reunir en un solo lugar cuentas, movimientos, inversiones y deudas, y sustituir las hojas de cálculo por datos fiables y actualizados.
 
