@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="logo.png" alt="Finvora" width="120" />
+<img src="logo.png" alt="uPlaniq" width="120" />
 
 # uPlaniq
 
